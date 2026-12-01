@@ -161,6 +161,8 @@
 
 ## 年度汇报
 
+论文目录 [ICDE 2024](2024.md) · [ICDE 2025](2025.md) · [ICDE 2026](2026.md)
+
 - [ICDE 2024 Research 论文整理汇报](ICDE_2024_文献整理汇报.md)
 - [ICDE 2025 Research 论文整理汇报](ICDE_2025_文献整理汇报.md)
 - [ICDE 2026 Research 论文整理汇报](ICDE_2026_文献整理汇报.md)
